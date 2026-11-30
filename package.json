@@ -1,0 +1,15 @@
+{
+  "name": "playforge-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QR multiplayer mini-games and AI game studio",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  }
+}
